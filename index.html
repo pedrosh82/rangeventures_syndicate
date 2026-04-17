@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Range Ventures - Investor Deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFBFF;--bg2:#F3F0FF;--bg3:#FFF;--bg4:#EDE8FF;--purple:#7C3AED;--purple-d:#5B21B6;--purple-l:#A78BFA;--cyan:#06B6D4;--pink:#D946EF;--grad:linear-gradient(135deg,var(--purple),var(--cyan),var(--pink));--grad2:linear-gradient(135deg,var(--purple),var(--pink));--t1:#1A1035;--t2:#4A4462;--t3:#8B85A0;--border:rgba(124,58,237,.10);--border2:rgba(124,58,237,.20);--shadow:0 1px 3px rgba(26,16,53,.05),0 8px 24px rgba(124,58,237,.05);--shadow2:0 4px 12px rgba(124,58,237,.10),0 20px 48px rgba(124,58,237,.08);--sans:'Plus Jakarta Sans',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--t1);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.gt{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:.9rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(250,251,255,.75);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none}.logo-i{width:24px;height:24px;background:var(--grad);border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.7rem}.logo-t{font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-r{display:flex;gap:1.8rem;align-items:center}.nav-r a{font-size:.68rem;color:var(--t3);text-decoration:none;letter-spacing:.1em;text-transform:uppercase;font-weight:600}.nav-r a:hover{color:var(--purple)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:6.5rem 3rem 4rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 38% 38% at 28% 30%,rgba(124,58,237,.05) 0%,transparent 60%),radial-gradient(ellipse 28% 28% at 68% 58%,rgba(6,182,212,.04) 0%,transparent 55%);pointer-events:none}
+.badge{font-family:var(--mono);font-size:.58rem;color:var(--purple);letter-spacing:.25em;text-transform:uppercase;background:var(--bg4);padding:.35rem .9rem;border-radius:100px;display:inline-block;margin-bottom:2rem;opacity:0;animation:fu .7s .2s forwards}
+.hero h1{font-size:clamp(1.8rem,3.8vw,3.2rem);font-weight:800;line-height:1.06;max-width:900px;margin-bottom:1.5rem;letter-spacing:-.03em;opacity:0;animation:fu .7s .35s forwards;white-space:nowrap}
+.hero-sub{font-size:1.1rem;color:var(--t1);max-width:100%;line-height:1.7;margin-bottom:2.5rem;opacity:0;animation:fu .7s .5s forwards;font-weight:400}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;opacity:0;animation:fu .7s .65s forwards}
+.kpi{display:flex;flex-direction:column;gap:.1rem;padding-left:1rem;border-left:1px solid var(--border)}.kpi:first-child{border-left:none;padding-left:0}.kpi-v{font-size:.95rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.kpi-l{font-size:.58rem;color:var(--t3);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.kpi-div{width:1px;height:34px;background:var(--border2)}
+section{padding:5.5rem 3rem;position:relative}
+.sl{font-family:var(--mono);font-size:.6rem;color:var(--purple);letter-spacing:.25em;text-transform:uppercase;margin-bottom:.8rem}
+.st{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;line-height:1.12;margin-bottom:.8rem;letter-spacing:-.02em}
+.sd{font-size:.88rem;color:var(--t2);max-width:560px;line-height:1.7}
+.sc{text-align:center}.sc .sd{margin:0 auto}
+.dg{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.dc{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:var(--shadow)}
+.dc-n{font-size:1.8rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1}
+.dc-l{font-size:.68rem;color:var(--t3);margin-top:.25rem;line-height:1.3;font-weight:500}
+.dc-s{font-size:.52rem;color:var(--purple-l);margin-top:.4rem;font-family:var(--mono);letter-spacing:.04em}
+.ctable{margin-top:2.5rem;background:var(--bg3);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.ctable-head{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;padding:.8rem 1.5rem;background:var(--bg4);font-size:.6rem;color:var(--purple);letter-spacing:.1em;text-transform:uppercase;font-weight:700;font-family:var(--mono)}
+.ctable-row{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;padding:.75rem 1.5rem;border-bottom:1px solid var(--border);font-size:.82rem;align-items:center}
+.ctable-row:last-child{border-bottom:none}.ctable-row span:first-child{font-weight:700}.ctable-row span:nth-child(2){color:var(--purple);font-weight:600}
+.uni-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.5rem}
+.uni{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:1.3rem;box-shadow:var(--shadow)}.uni-name{font-weight:700;font-size:.88rem}.uni-meta{font-size:.7rem;color:var(--t3);margin-top:.2rem}.uni-val{font-size:.95rem;font-weight:800;margin-top:.4rem;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.abox{background:var(--bg3);border:1px solid var(--border2);border-radius:14px;padding:2.5rem;margin-top:2.5rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.abox::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad)}.abox h3{font-size:1.2rem;font-weight:800;margin-bottom:.8rem}.abox p{font-size:.85rem;color:var(--t2);line-height:1.7;margin-bottom:.6rem}
+.deals{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2.5rem}
+.deal{background:var(--bg3);border:1px solid var(--border);border-radius:14px;padding:1.8rem;box-shadow:var(--shadow);transition:all .35s}.deal:hover{box-shadow:var(--shadow2);transform:translateY(-2px)}
+.dtag{font-family:var(--mono);font-size:.55rem;color:#fff;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .6rem;border-radius:100px;display:inline-block;margin-bottom:.8rem}
+.dtag.cl{background:linear-gradient(135deg,#059669,var(--cyan))}.dtag.ft{background:var(--grad2)}.dtag.ai{background:linear-gradient(135deg,#f59e0b,#ef4444)}
+.deal h4{font-size:1.05rem;font-weight:700;margin-bottom:.3rem}.deal-sub{font-size:.72rem;color:var(--t3);font-style:italic;margin-bottom:.6rem}.deal p{font-size:.78rem;color:var(--t2);line-height:1.6;margin-bottom:.8rem}
+.deal-row{display:flex;gap:1rem;padding-top:.8rem;border-top:1px solid var(--border);flex-wrap:wrap}
+.ds{display:flex;flex-direction:column;gap:.05rem}.ds strong{font-size:.78rem;font-weight:700;color:var(--t1)}.ds span{font-size:.52rem;color:var(--t3);letter-spacing:.07em;text-transform:uppercase;font-weight:500}
+.str{background:var(--bg2)}
+.sf{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.fs{padding:1.6rem 1.4rem;background:var(--bg3);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow)}
+.fs-n{font-size:1.6rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;opacity:.3;margin-bottom:.4rem}
+.fs h4{font-size:.92rem;font-weight:700;margin-bottom:.3rem}.fs p{font-size:.75rem;color:var(--t2);line-height:1.55}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:2.5rem;align-items:start}
+.tt{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:1.8rem;box-shadow:var(--shadow)}
+.tr{display:flex;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--border)}.tr:last-child{border-bottom:none}
+.tr-d{width:6px;height:6px;border-radius:50%;background:var(--grad);margin-right:.8rem;flex-shrink:0}
+.tr-l{flex:1;font-size:.8rem;color:var(--t2)}.tr-v{font-size:.85rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.tn{padding:1rem;background:var(--bg4);border-radius:10px;border-left:3px solid var(--purple);font-size:.76rem;color:var(--t2);line-height:1.6;margin-top:1.2rem}
+.tp{font-size:.84rem;color:var(--t2);line-height:1.7;margin-bottom:.8rem}
+.lead{background:var(--bg2)}
+.lc{display:grid;grid-template-columns:auto 1fr;gap:2rem;margin-top:2.5rem;background:var(--bg3);border:1px solid var(--border);border-radius:14px;padding:2.2rem;box-shadow:var(--shadow);align-items:start}
+.lav{width:120px;height:120px;border-radius:12px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:#fff;font-weight:800}
+.li h3{font-size:1.3rem;font-weight:800;margin-bottom:.15rem}
+.li-role{font-family:var(--mono);font-size:.62rem;color:var(--purple);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.8rem}
+.li p{font-size:.82rem;color:var(--t2);line-height:1.65;margin-bottom:.5rem}
+.ltags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.8rem}
+.lt{font-size:.58rem;padding:.25rem .6rem;background:var(--bg4);border-radius:100px;color:var(--purple);font-weight:600}
+/* INFO GRID for new sections */
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.5rem}
+.ig2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2.5rem}
+.ic{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:1.8rem;box-shadow:var(--shadow)}
+.ic h4{font-size:.95rem;font-weight:700;margin-bottom:.4rem}.ic p{font-size:.8rem;color:var(--t2);line-height:1.6}
+.ic-n{font-size:1.4rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.3rem}
+/* Risk items */
+.ri{display:flex;gap:1rem;align-items:start;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+.ri:last-child{border-bottom:none}
+.ri-icon{width:32px;height:32px;background:var(--bg4);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.ri-content{flex:1}.ri-content h4{font-size:.88rem;font-weight:700;margin-bottom:.2rem}.ri-content p{font-size:.78rem;color:var(--t2);line-height:1.55}
+
+/* VISA HIGHLIGHT */
+.visa-hl{background:linear-gradient(135deg,#1A1068 0%,#0D47A1 50%,#1565C0 100%);border-radius:16px;padding:2.5rem;margin-top:3rem;position:relative;overflow:hidden;box-shadow:0 4px 24px rgba(13,71,161,.25)}
+.visa-hl::before{content:'';position:absolute;top:-30%;right:-10%;width:300px;height:300px;background:radial-gradient(circle,rgba(255,255,255,.06) 0%,transparent 70%);pointer-events:none}
+.visa-hl::after{content:'';position:absolute;bottom:-20%;left:-5%;width:200px;height:200px;background:radial-gradient(circle,rgba(245,185,0,.08) 0%,transparent 70%);pointer-events:none}
+.visa-badge{display:inline-block;background:rgba(255,255,255,.15);padding:.3rem .8rem;border-radius:100px;font-family:var(--mono);font-size:.58rem;color:rgba(255,255,255,.7);letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem}
+.visa-hl h3{font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.visa-hl p{font-size:.88rem;color:rgba(255,255,255,.8);line-height:1.7;margin-bottom:.5rem}
+.visa-stats{display:flex;gap:2rem;margin-top:1.2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.visa-stat strong{font-size:1.1rem;font-weight:800;color:#F5B900;display:block}
+.visa-stat span{font-size:.58rem;color:rgba(255,255,255,.5);letter-spacing:.08em;text-transform:uppercase}
+/* IMAGE BREAKS */
+.img-break{width:100%;padding:0 3rem;margin:0}
+.img-break-inner{width:100%;height:220px;border-radius:16px;overflow:hidden;position:relative}
+.img-break-inner img{width:100%;height:100%;object-fit:cover}
+.img-break-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(124,58,237,.3),rgba(6,182,212,.2))}
+.img-break-text{position:absolute;bottom:1.5rem;left:2rem;color:#fff;font-family:var(--mono);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+/* BY THE NUMBERS */
+.btn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:2rem}
+.btn-card{background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:1.8rem 0.8rem;text-align:center;position:relative;overflow:visible;transition:transform .3s,box-shadow .3s}
+.btn-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,58,237,.1)}
+.btn-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad)}
+.btn-n{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--purple);line-height:1}
+.btn-l{font-size:.72rem;color:var(--t2);margin-top:.4rem;line-height:1.4}
+.btn-sub{font-size:.62rem;color:var(--t3);margin-top:.2rem}
+/* CTA BUTTON */
+.cta-wrap{text-align:center;margin-top:2.5rem}
+.cta-btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 2.5rem;background:linear-gradient(135deg,var(--purple),var(--pink));color:#fff;border:none;border-radius:100px;font-family:var(--sans);font-size:1rem;font-weight:700;letter-spacing:.04em;cursor:pointer;text-decoration:none;transition:all .3s;box-shadow:0 4px 20px rgba(124,58,237,.3)}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(124,58,237,.4)}
+.cta-btn svg{width:20px;height:20px}
+.cta-sub{font-size:.72rem;color:var(--t3);margin-top:.8rem}
+/* FOMO BANNER */
+.fomo{background:linear-gradient(135deg,var(--purple-d),var(--purple));border-radius:14px;padding:2.2rem 2.5rem;margin-top:2.5rem;color:#fff;position:relative;overflow:hidden;box-shadow:0 4px 20px rgba(124,58,237,.25)}
+.fomo::after{content:'';position:absolute;top:-50%;right:-20%;width:300px;height:300px;background:radial-gradient(circle,rgba(255,255,255,.08) 0%,transparent 70%);pointer-events:none}
+.fomo-label{font-family:var(--mono);font-size:.55rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:.6rem}
+.fomo h3{font-size:1.2rem;font-weight:800;margin-bottom:.6rem;color:#fff}
+.fomo p{font-size:.85rem;color:rgba(255,255,255,.8);line-height:1.65}
+.fomo-stats{display:flex;gap:2rem;margin-top:1.2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.15)}
+.fomo-s{display:flex;flex-direction:column;gap:.1rem}
+.fomo-s strong{font-size:.9rem;font-weight:700;color:#fff}
+.fomo-s span{font-size:.52rem;color:rgba(255,255,255,.5);letter-spacing:.08em;text-transform:uppercase}
+/* CO-INVESTOR BAR */
+.coinv{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem;justify-content:center}
+.coinv-item{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:.5rem 1rem;font-size:.72rem;font-weight:600;color:var(--t2);box-shadow:var(--shadow)}
+/* ROADMAP */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem}
+.road-item{background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:1.5rem;box-shadow:var(--shadow);position:relative}
+.road-item::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);border-radius:12px 12px 0 0;opacity:.3}
+.road-item.active::before{opacity:1}
+.road-year{font-family:var(--mono);font-size:.6rem;color:var(--purple);letter-spacing:.15em;text-transform:uppercase;margin-bottom:.4rem}
+.road-item h4{font-size:.88rem;font-weight:700;margin-bottom:.3rem}
+.road-item p{font-size:.72rem;color:var(--t2);line-height:1.5}
+/* FAQ */
+.faq{margin-top:2.5rem}
+.faq-item{border-bottom:1px solid var(--border);padding:1.2rem 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-size:.9rem;font-weight:700;margin-bottom:.4rem;color:var(--t1)}
+.faq-a{font-size:.82rem;color:var(--t2);line-height:1.65}
+
+.contact{text-align:center;padding:5rem 3rem}
+.contact::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 45% 35% at 50% 50%,rgba(124,58,237,.04) 0%,transparent 70%)}
+.cemail{font-family:var(--mono);font-size:.92rem;color:var(--purple);margin-top:1.2rem;display:block;text-decoration:none;cursor:pointer}
+.cfine{margin-top:1.5rem;font-size:.62rem;color:var(--t3);max-width:480px;margin-left:auto;margin-right:auto;line-height:1.5}
+footer{padding:1.8rem 3rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;font-size:.66rem;color:var(--t3)}
+@keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(20px);transition:all .55s cubic-bezier(.22,1,.36,1)}.reveal.visible{opacity:1;transform:translateY(0)}
+.nav-ham{display:none;font-size:1.3rem;color:var(--purple);cursor:pointer;padding:.3rem}
+@media(max-width:1024px){.dg,.deals,.uni-row,.ig{grid-template-columns:repeat(2,1fr)}.sf,.road{grid-template-columns:repeat(2,1fr)}.tg,.lc,.ig2{grid-template-columns:1fr}.btn-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.nav-r{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg3);flex-direction:column;padding:1.5rem 2rem;gap:1.2rem;border-bottom:1px solid var(--border);box-shadow:var(--shadow2)}.nav-r.open{display:flex}.nav-r a{font-size:.78rem}.nav-ham{display:block}}
+@media(max-width:640px){nav{padding:.7rem 1.2rem}section,.hero,.contact{padding-left:1.2rem;padding-right:1.2rem}.hero h1{font-size:1.8rem;white-space:normal}.kpi-row{grid-template-columns:repeat(2,1fr);gap:.8rem}.sf,.dg,.deals,.uni-row,.ig,.ig2,.road,.btn-grid{grid-template-columns:1fr}footer{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo"><div class="logo-i">&#x1F4A1;</div><div class="logo-t">Range Ventures</div></a>
+  <div class="nav-r">
+    <a href="#thesis">Thesis</a>
+    <a href="#africa">Why Africa</a>
+    <a href="#deals">Deal Flow</a>
+    <a href="#structure">Structure</a>
+    <a href="#terms">Terms</a>
+    <a href="#lead">Lead</a>
+    <a href="#risk">Risk</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <div class="nav-ham" onclick="document.querySelector('.nav-r').classList.toggle('open')">&#9776;</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">Investor Deck &#183; Confidential</div>
+  <h1>Access Africa's Best Early-Stage Deals. <span class="gt">Before Everyone Else.</span></h1>
+  <p class="hero-sub">Range Ventures is an advisory that sources, structures, and syndicates early-stage tech investments into frontier and emerging markets. Riccardo Petrantoni acts as Lead Syndicator &#8212; delivering proprietary deal flow through SPVs with full investor discretion on every deal.</p>
+  <div class="kpi-row">
+    <div class="kpi"><span class="kpi-v">Pre-Seed to Series A</span><span class="kpi-l">Early Stage Focus</span></div>
+    <div class="kpi"><span class="kpi-v">Sector Agnostic</span><span class="kpi-l">Founder + Market Driven</span></div>
+    <div class="kpi"><span class="kpi-v">$10K Min Per Deal</span><span class="kpi-l">Your Min Ticket</span></div>
+    <div class="kpi"><span class="kpi-v">Min 2 Deals / Year</span><span class="kpi-l">Commitment to Participate</span></div>
+    <div class="kpi"><span class="kpi-v">$100K+ Per Startup</span><span class="kpi-l">Min Investment</span></div>
+    <div class="kpi"><span class="kpi-v">80% Africa / 20% Others</span><span class="kpi-l">Geographic Focus</span></div>
+  </div>
+</section>
+
+<!-- THESIS -->
+<section id="thesis">
+  <div class="sl reveal">Investment Thesis</div>
+  <div class="st reveal">Sector-agnostic. Early stage. <span class="gt">Frontier-first.</span></div>
+  <div class="abox reveal">
+    <h3>Range Ventures backs exceptional founders solving real problems at scale &#8212; regardless of sector.</h3>
+    <p><strong>Stage:</strong> Pre-Seed to Series A. We enter early and grow with the company.</p>
+    <p><strong>Sector:</strong> Agnostic. We follow founder quality and market size, not sector trends.</p>
+    <p><strong>Geography:</strong> ~80% Africa (pan-African, all 54 markets) as the primary frontier. ~20% opportunistic in Latin America, Southeast Asia, South Asia, and East Asia.</p>
+  </div>
+</section>
+
+<!-- BY THE NUMBERS -->
+<section class="str">
+  <div class="sl reveal">By the Numbers</div>
+  <div class="st reveal">Track record since <span class="gt">March 2024</span></div>
+  <div class="btn-grid reveal">
+    <div class="btn-card">
+      <div class="btn-n">500+</div>
+      <div class="btn-l">Deals Reviewed</div>
+      <div class="btn-sub">10 investments made (2% hit rate)</div>
+    </div>
+    <div class="btn-card">
+      <div class="btn-n">50%</div>
+      <div class="btn-l">Follow-On Rate</div>
+      <div class="btn-sub">Portfolio companies raising next round</div>
+    </div>
+    <div class="btn-card">
+      <div class="btn-n">500+</div>
+      <div class="btn-l">Founders in Network</div>
+      <div class="btn-sub">50+ VCs across Africa, US, Asia</div>
+    </div>
+    <div class="btn-card">
+      <div class="btn-n">8</div>
+      <div class="btn-l">Tier-1 Co-Investors</div>
+      <div class="btn-sub">In our deals (see below)</div>
+    </div>
+  </div>
+  <div class="abox reveal" style="margin-top:1.5rem;padding:1.2rem 1.5rem">
+    <div style="font-family:var(--mono);font-size:.6rem;color:var(--purple);letter-spacing:.15em;text-transform:uppercase;margin-bottom:.6rem;font-weight:700">Co-Invested Alongside</div>
+    <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Congruent Ventures</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Lowercarbon Capital</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Toyota Ventures</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Antler Africa</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Morningside Ventures</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Flybridge Capital</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Hustle Fund</span>
+      <span style="padding:.4rem .9rem;background:var(--bg4);border-radius:100px;font-size:.72rem;font-weight:600;color:var(--t1)">Bon Angels</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY NOW -->
+<section class="str">
+  <div class="sl reveal">Why Now</div>
+  <div class="st reveal">The math is broken &#8212; <span class="gt">in your favor</span></div>
+  <div class="ig reveal">
+    <div class="ic">
+      <div class="ic-n">$3.8B Market, 1.4B People</div>
+      <p>Africa is the most undercapitalized tech market relative to population on earth. The same quality founders building the same quality companies &#8212; at a fraction of the valuation. The gap between capital and opportunity is where returns live.</p>
+    </div>
+    <div class="ic">
+      <div class="ic-n">1.4B People, 60% Under 25</div>
+      <p>The largest young population on earth is going digital. Mobile-first, leapfrog economics. No legacy systems to replace &#8212; just greenfield markets adopting technology faster than any previous generation.</p>
+    </div>
+    <div class="ic">
+      <div class="ic-n">Less Than 1% of Global VC</div>
+      <p>Africa receives a fraction of global venture capital despite producing 9 unicorns. The continent is home to 25% of the world's youth but attracts less than 1% of VC funding. The math is broken &#8212; in your favor.</p>
+    </div>
+    <div class="ic">
+      <div class="ic-n">Non-Correlated Returns</div>
+      <p>African tech moves independently from US and China market cycles. Different macro drivers, different consumer behavior, different regulatory environments. For allocators: this is true portfolio diversification, not just geographic rebalancing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS THESIS -->
+<section>
+  <div class="sl reveal">The Core Advantage</div>
+  <div class="st reveal">In venture, the real asset class is <span class="gt">access</span></div>
+  <div class="abox reveal">
+    <h3>The best deals don't go to the highest bidder. They go to the people in the room.</h3>
+    <p>VC in emerging markets is not a public market. Returns are driven by access: knowing founders before rounds close, having allocation rights, and being trusted by networks that control deal flow.</p>
+    <p>Africa receives ~1% of global VC despite being home to 25% of the world's youth. That gap is where the opportunity lives &#8212; and where access matters most.</p>
+  </div>
+</section>
+
+<!-- WHY AFRICA -->
+<section class="str" id="africa">
+  <div class="sl reveal">Why Africa &#183; Briter Intelligence 2025</div>
+  <div class="st reveal">A $3.8B ecosystem in <span class="gt">resilient recovery</span></div>
+  <div class="dg">
+    <div class="dc reveal"><div class="dc-n">$3.8B</div><div class="dc-l">Total funding 2025<br>+32% YoY</div><div class="dc-s">Briter Intelligence 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">$1B+</div><div class="dc-l">Debt funding (record)<br>First time above $1B</div><div class="dc-s">Briter Intelligence 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">+8%</div><div class="dc-l">Deals YoY<br>Volume rising</div><div class="dc-s">Briter Intelligence 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">$1B+</div><div class="dc-l">Fintech funding<br>#1 sector by value + deals</div><div class="dc-s">Briter Intelligence 2025</div></div>
+  </div>
+  <div class="dg" style="margin-top:1rem">
+    <div class="dc reveal"><div class="dc-n">9</div><div class="dc-l">Unicorns<br>(8 fintech)</div><div class="dc-s">TechCrunch 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">63</div><div class="dc-l">Acquisitions in 2025<br>Market maturing</div><div class="dc-s">Briter Intelligence 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">3x</div><div class="dc-l">Cleantech growth<br>vs 2024 total</div><div class="dc-s">Briter Intelligence 2025</div></div>
+    <div class="dc reveal"><div class="dc-n">AI</div><div class="dc-l">Fastest-watched<br>Applied use cases rising</div><div class="dc-s">Briter Intelligence 2025</div></div>
+  </div>
+  <div class="ctable reveal" style="margin-top:2rem">
+    <div class="ctable-head"><span>Country</span><span>Share 2025</span><span>Deals</span><span>Key Signal</span></div>
+    <div class="ctable-row"><span>South Africa</span><span>32%</span><span>High</span><span>#1 by funding share, broad-based</span></div>
+    <div class="ctable-row"><span>Kenya</span><span>29%</span><span>High</span><span>#2, strong deal pipeline</span></div>
+    <div class="ctable-row"><span>Egypt</span><span>15%</span><span>High</span><span>Gulf investor interest, dense pipeline</span></div>
+    <div class="ctable-row"><span>Nigeria</span><span>8%</span><span>Highest</span><span>Most deals, lowest share since 2019</span></div>
+    <div class="ctable-row"><span>Rest of Africa</span><span>16%</span><span>Growing</span><span>Broadening beyond the Big Four</span></div>
+  </div>
+  <div class="sl reveal" style="margin-top:3rem">Africa's 9 Unicorns</div>
+  <div class="uni-row">
+    <div class="uni reveal"><div class="uni-name">Flutterwave</div><div class="uni-meta">Nigeria &#183; Payments &#183; 2021</div><div class="uni-val">$3.0B</div></div>
+    <div class="uni reveal"><div class="uni-name">OPay</div><div class="uni-meta">Nigeria &#183; Mobile payments &#183; 2021</div><div class="uni-val">$2.75B</div></div>
+    <div class="uni reveal"><div class="uni-name">Wave</div><div class="uni-meta">Senegal &#183; Mobile money &#183; 2021</div><div class="uni-val">$1.7B</div></div>
+    <div class="uni reveal"><div class="uni-name">Andela</div><div class="uni-meta">Nigeria &#183; Talent &#183; 2021</div><div class="uni-val">$1.5B</div></div>
+    <div class="uni reveal"><div class="uni-name">TymeBank</div><div class="uni-meta">South Africa &#183; Digital bank &#183; 2024</div><div class="uni-val">$1.5B</div></div>
+    <div class="uni reveal"><div class="uni-name">Chipper Cash</div><div class="uni-meta">Uganda/US &#183; Payments &#183; 2021</div><div class="uni-val">$1.25B</div></div>
+    <div class="uni reveal"><div class="uni-name">Interswitch</div><div class="uni-meta">Nigeria &#183; Payments &#183; 2019</div><div class="uni-val">$1.0B</div></div>
+    <div class="uni reveal"><div class="uni-name">Moniepoint</div><div class="uni-meta">Nigeria &#183; Fintech &#183; 2024</div><div class="uni-val">$1.0B+</div></div>
+    <div class="uni reveal"><div class="uni-name">MNT-Halan</div><div class="uni-meta">Egypt &#183; Fintech &#183; 2023</div><div class="uni-val">$1.0B+</div></div>
+  </div>
+  <div class="abox reveal" style="margin-top:2rem">
+    <h3>The Exit Market is Maturing</h3>
+    <p>63 acquisitions announced in 2025, including Meta x PlayAI and Nedbank x iKhokha. Debt surpassed $1B for the first time in a decade. Average deal size (excl. mega-deals) hit its highest level since 2018. Non-Western capital sources (Japan, GCC) emerging as increasingly important. Solar energy was the top-funded category, reflecting investor focus on infrastructure-like cleantech with predictable returns.</p>
+  </div>
+</section>
+
+<!-- DEAL ACCESS -->
+<section id="deals">
+  <div class="sl reveal">Deal Access &#183; Portfolio Examples</div>
+  <div class="st reveal">The type of companies we <span class="gt">source and access</span></div>
+  <div class="deals">
+    <div class="deal reveal">
+      <span class="dtag cl">Climate &#183; EV &#183; East Africa</span>
+      <h4>Zeno</h4>
+      <div class="deal-sub">Electric mobility and distributed energy &#183; <a href="https://zeno.earth/" style="color:var(--cyan);text-decoration:none;font-style:normal" target="_blank">zeno.earth</a></div>
+      <p>Full EV ecosystem: motorcycles + battery-swap + home energy. 25,000+ waitlist. 800+ bikes built. 150+ charge locations. 50% lower operating costs vs petrol.</p>
+      <div class="deal-row">
+        <div class="ds"><strong>Michael Spencer</strong><span>CEO &#183; Ex-Tesla</span></div>
+        <div class="ds"><strong>$34.5M</strong><span>Total Raised</span></div>
+        <div class="ds"><strong>Congruent</strong><span>Series A Lead</span></div>
+        <div class="ds"><strong>Lowercarbon, Toyota</strong><span>Seed Backers</span></div>
+      </div>
+    </div>
+    <div class="deal reveal">
+      <span class="dtag ft">Fintech &#183; SaaS &#183; Nigeria</span>
+      <h4>Cantant</h4>
+      <div class="deal-sub">Accounting software for African SMEs &#183; <a href="https://www.mycantant.com/" style="color:var(--pink);text-decoration:none;font-style:normal" target="_blank">mycantant.com</a></div>
+      <p>QuickBooks for Africa. 50M+ addressable SMEs across the continent with no proper financial tools. Harvard MBA-led founding team with NY tier-1 VC backing.</p>
+      <div class="deal-row">
+        <div class="ds"><strong>Harvard MBA</strong><span>CEO Background</span></div>
+        <div class="ds"><strong>NY Tier-1 VCs</strong><span>Backers</span></div>
+        <div class="ds"><strong>50M+</strong><span>Addressable SMEs</span></div>
+        <div class="ds"><strong>Early Stage</strong><span>Round</span></div>
+      </div>
+    </div>
+    <div class="deal reveal">
+      <span class="dtag ai">AI &#183; Creator Marketing &#183; Korea</span>
+      <h4>Storika</h4>
+      <div class="deal-sub">Autopilot for cross-border creator marketing &#183; Seed &#183; <a href="https://www.storika.ai" style="color:#f59e0b;text-decoration:none;font-style:normal" target="_blank">storika.ai</a></div>
+      <p>AI agent automating influencer discovery, outreach, and campaign management. Backed by Korean tier-1 VCs and the largest K-beauty corporate (~$8B revenue, 30+ brands).</p>
+      <div class="deal-row">
+        <div class="ds"><strong>Seed Stage</strong><span>Round</span></div>
+        <div class="ds"><strong>Korean Tier-1 VC</strong><span>Lead Investor</span></div>
+        <div class="ds"><strong>$8B Revenue</strong><span>K-Beauty Corporate</span></div>
+        <div class="ds"><strong>30+ Brands</strong><span>Portfolio Partner</span></div>
+      </div>
+    </div>
+    <div class="deal reveal">
+      <span class="dtag ft">Fintech &#183; EWA &#183; Kenya</span>
+      <h4>Jahazii</h4>
+      <div class="deal-sub">Earned Wage Access and workforce OS &#183; Pre-Seed &#183; <a href="https://jahazii.io/" style="color:var(--pink);text-decoration:none;font-style:normal" target="_blank">jahazii.io</a></div>
+      <p>Workforce operating system for Africa's informal economy. Employees access earned wages before payday; employers automate HR and payroll. 87% of Sub-Saharan jobs are informal.</p>
+      <div class="deal-row">
+        <div class="ds"><strong>$400K</strong><span>Pre-Seed &#183; 2025</span></div>
+        <div class="ds"><strong>Antler East Africa</strong><span>Lead Investor</span></div>
+        <div class="ds"><strong>Jozi Angels</strong><span>Co-Investor</span></div>
+        <div class="ds"><strong>260M</strong><span>Formal Employees</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE DEAL FOMO -->
+  <div class="fomo reveal">
+    <div class="fomo-label">Live Deal &#183; Allocation Closing</div>
+    <h3>First Syndicate Deal: Series A &#8212; HR Tech for Deskless Workers &#183; South Africa</h3>
+    <p>Range Ventures has secured allocation in a Series A round for a top-tier South African HR technology company serving deskless workers across the continent. The company has demonstrated strong unit economics and clear path to profitability. The round is oversubscribed &#8212; remaining allocation is limited and will be distributed to confirmed syndicate members on a first-committed basis.</p>
+    <div class="fomo-stats">
+      <div class="fomo-s"><strong>Series A</strong><span>Round</span></div>
+      <div class="fomo-s"><strong>South Africa</strong><span>HQ</span></div>
+      <div class="fomo-s"><strong>HR Tech / Deskless</strong><span>Sector</span></div>
+      <div class="fomo-s"><strong>Oversubscribed</strong><span>Round Status</span></div>
+      <div class="fomo-s"><strong>Limited</strong><span>Remaining Allocation</span></div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- VISA ACCELERATOR HIGHLIGHT -->
+<section>
+  <div class="visa-hl reveal">
+    <div class="visa-badge">Exclusive Pipeline</div>
+    <h3>Visa Accelerator Program Africa</h3>
+    <p>Privileged access to Visa's fintech accelerator &#8212; pre-vetted deal flow before it hits the market.</p>
+    <div class="visa-stats">
+      <div class="visa-stat"><strong>60+</strong><span>Startups Accelerated</span></div>
+      <div class="visa-stat"><strong>25+</strong><span>Countries</span></div>
+      <div class="visa-stat"><strong>2x / Year</strong><span>Cohorts</span></div>
+      <div class="visa-stat"><strong>Seed &#8211; Series A</strong><span>Stage</span></div>
+      <div class="visa-stat"><strong>Plug and Play</strong><span>Partner</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO CONSTRUCTION -->
+<section class="str">
+  <div class="sl reveal">Portfolio Construction</div>
+  <div class="st reveal">Designed for <span class="gt">diversified exposure</span> over time</div>
+  <div class="ig reveal">
+    <div class="ic">
+      <div class="ic-n">8-12 Deals</div>
+      <h4>Target over 24 months</h4>
+      <p>Enough to build a diversified early-stage portfolio across multiple countries, sectors, and stages &#8212; without over-concentration in any single bet.</p>
+    </div>
+    <div class="ic">
+      <div class="ic-n">4+ Countries</div>
+      <h4>Geographic spread</h4>
+      <p>Across Africa's Big Four (Kenya, South Africa, Nigeria, Egypt) and emerging hubs. With 20% opportunistic exposure to SEA, South Asia, LatAm, and East Asia.</p>
+    </div>
+    <div class="ic">
+      <div class="ic-n">3+ Sectors</div>
+      <h4>Sector diversification</h4>
+      <p>Fintech, climate, SaaS, healthtech, logistics, AI &#8212; sector-agnostic approach naturally diversifies the portfolio across the highest-conviction opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STRUCTURE -->
+<section id="structure">
+  <div class="sc">
+    <div class="sl reveal">How It Works</div>
+    <div class="st reveal">Advisory-led. <span class="gt">Deal by deal.</span> Zero blind pool.</div>
+  </div>
+  <div class="sf">
+    <div class="fs reveal"><div class="fs-n">01</div><h4>Proprietary Deal Flow</h4><p>Range Ventures maintains proprietary deal flow and collaborates with VCs, universities, and angel investment groups across Africa and emerging markets.</p></div>
+    <div class="fs reveal"><div class="fs-n">02</div><h4>Data Room and Memo</h4><p>Each opportunity includes a full data room: thesis, financials, holding structures, competitive landscape, and founder profile. Complete transparency.</p></div>
+    <div class="fs reveal"><div class="fs-n">03</div><h4>Opt-In or Pass</h4><p>Every deal is optional. Soft commitments signal intent but carry no obligation. You invest only in what you believe in.</p></div>
+    <div class="fs reveal"><div class="fs-n">04</div><h4>SPV and Deploy</h4><p>Each deal is an SPV via Sydecar or AngelList. Capital pools, deploys, and Riccardo provides active portfolio support post-investment.</p></div>
+  </div>
+</section>
+
+<!-- TERMS -->
+<section class="str" id="terms">
+  <div class="sl reveal">Deal Economics</div>
+  <div class="st reveal">Transparent. <span class="gt">Investor-aligned.</span> Case by case.</div>
+  <div class="tg">
+    <div class="tt reveal">
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Minimum to join per deal</div><div class="tr-v">$10,000</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Minimum deals per year</div><div class="tr-v">2</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Minimum investment per startup</div><div class="tr-v">$100,000</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Carried interest</div><div class="tr-v">10%</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Sourcing, diligence, memo and portfolio support</div><div class="tr-v">$5,000 pro rata</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">SPV admin</div><div class="tr-v">Sydecar or AngelList, case by case</div></div>
+      <div class="tr"><div class="tr-d"></div><div class="tr-l">Deal terms</div><div class="tr-v">Best available, case by case</div></div>
+    </div>
+    <div class="reveal">
+      <p class="tp">10% carry is half the industry standard. Carry is earned through active portfolio support, not just capital deployment.</p>
+      <p class="tp">$5,000 sourcing fee covers deal access, due diligence, investor memo, and ongoing portfolio support. Split pro rata &#8212; cost per investor shrinks as the syndicate grows.</p>
+      <p class="tp"><strong>Skin in the Game:</strong> Riccardo co-invests personal capital in every deal presented to the syndicate. Full alignment &#8212; he only wins when investors win.</p>
+      <div class="tn"><strong>Soft Commitment:</strong> Indicate an annual deployment range. Allows Range Ventures to negotiate allocations &#8212; but every deal remains fully optional.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REPORTING AND GOVERNANCE -->
+<section>
+  <div class="sl reveal">Reporting and Governance</div>
+  <div class="st reveal">Institutional-grade <span class="gt">transparency</span> at every stage</div>
+  <div class="ig2 reveal">
+    <div class="ic">
+      <h4>Pre-Investment</h4>
+      <p>Full data room per deal: investment memo, financial model, competitive analysis, founder background, holding structure details, and term sheet summary. Investors review everything before committing capital.</p>
+    </div>
+    <div class="ic">
+      <h4>Post-Investment</h4>
+      <p>Quarterly portfolio updates with founder progress reports, key metrics, and milestone tracking. Annual valuation estimates where applicable. Direct access to founder Q&amp;A sessions for syndicate members.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LEGAL AND TAX -->
+<section class="str">
+  <div class="sl reveal">Legal and Tax Structure</div>
+  <div class="st reveal">Clean structures, <span class="gt">familiar frameworks</span></div>
+  <div class="ig reveal">
+    <div class="ic">
+      <h4>SPV per Deal</h4>
+      <p>Each investment is ring-fenced in its own Special Purpose Vehicle via Sydecar or AngelList. No cross-liability between deals. Individual subscription documents per SPV.</p>
+    </div>
+    <div class="ic">
+      <h4>Delaware / UK Holdings</h4>
+      <p>Most portfolio companies maintain their holding entity in Delaware (US) or the UK &#8212; providing internationally recognized legal frameworks, established investor protections, and efficient dispute resolution.</p>
+    </div>
+    <div class="ic">
+      <h4>Tax Reporting</h4>
+      <p>K-1 tax reporting for US-based investors. Non-US investors receive relevant documentation per SPV jurisdiction. All structures reviewed by qualified legal counsel prior to deployment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RISK FACTORS -->
+<section id="risk">
+  <div class="sl reveal">Risk Factors</div>
+  <div class="st reveal">What we mitigate &#8212; and what we <span class="gt">cannot</span></div>
+  <div class="abox reveal" style="padding:2rem">
+    <div class="ri">
+      <div class="ri-icon">&#x1F4B1;</div>
+      <div class="ri-content"><h4>Currency Risk</h4><p>African currencies (ZAR, NGN, KES, EGP) are volatile. We mitigate through Delaware/UK holding structures that transact in USD, and by backing companies with USD-denominated revenue models or cross-border economics.</p></div>
+    </div>
+    <div class="ri">
+      <div class="ri-icon">&#x23F3;</div>
+      <div class="ri-content"><h4>Liquidity and Time Horizon</h4><p>Early-stage venture is illiquid by nature. Expect 5-8 year hold periods. The growing M&amp;A market (67 exits in 2025) and emerging IPO pipeline are improving liquidity pathways, but this remains a long-duration asset class.</p></div>
+    </div>
+    <div class="ri">
+      <div class="ri-icon">&#x2696;</div>
+      <div class="ri-content"><h4>Regulatory and Political</h4><p>Regulatory environments vary across 54 African markets. We prioritize jurisdictions with established startup frameworks (Kenya, South Africa, Nigeria, Egypt) and founders who understand local compliance. Delaware/UK holding structures provide an additional governance layer.</p></div>
+    </div>
+    <div class="ri">
+      <div class="ri-icon">&#x1F4C9;</div>
+      <div class="ri-content"><h4>Capital Loss</h4><p>Early-stage investing carries inherent risk of total loss. Portfolio diversification across 8-12 deals, rigorous diligence, and co-investment alongside tier-1 VCs reduce &#8212; but do not eliminate &#8212; this risk. Past performance does not guarantee future results.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPECTED RETURNS -->
+<section class="str">
+  <div class="sl reveal">Return Profile</div>
+  <div class="st reveal">What early-stage <span class="gt">frontier VC</span> can deliver</div>
+  <div class="ig2 reveal">
+    <div class="ic">
+      <h4>The Opportunity</h4>
+      <p>Early-stage VC in emerging markets has historically generated outsized returns for top-quartile managers. Lower entry valuations, less competition for deals, and massive addressable markets create the conditions for 5-10x outlier outcomes. Africa's 9 unicorns were once pre-seed companies &#8212; early investors in Flutterwave, OPay, and Wave saw returns exceeding 50-100x.</p>
+    </div>
+    <div class="ic">
+      <h4>The Realistic Expectation</h4>
+      <p>A well-constructed early-stage portfolio targets 3-5x net return over 5-8 years, driven by 1-2 breakout winners in a portfolio of 8-12 investments. The deal-by-deal structure means investors only deploy into their highest-conviction opportunities &#8212; improving selectivity versus blind-pool funds.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- THE LEAD -->
+<section class="lead" id="lead">
+  <div class="sl reveal">The Lead</div>
+  <div class="st reveal"><span class="gt">Riccardo Petrantoni</span></div>
+  <div class="lc reveal">
+    <div class="lav">RP</div>
+    <div class="li">
+      <h3>Riccardo Petrantoni</h3>
+      <div class="li-role">Founder and Lead Syndicator &#183; Range Ventures &#183; Cape Town</div>
+      <p>17 years building tech startups as CEO and founder across Italy, USA, Singapore, and Thailand. Also lived and worked in Australia, Taiwan, and South Africa, where Range Ventures is based. 3 exits under his belt, 3 companies still operating. Operator turned investor and advisor since March 2024.</p>
+      <p><strong>VC Lab Fellowship (2025)</strong> &#8212; Completed the VC Lab program (the "VC MBA"), ranking among the top 30 fellows. Secured a residency at <strong>Jedar Capital</strong>, a US-based venture firm focused on Africa.</p>
+      <p><strong>A54 Co-Founding Member</strong> &#8212; A54 (formerly XA Africa) is an exclusive, operator-led angel network founded by <strong>Nitin Gajria</strong> (American VC, Managing Director APAC at Google) and <strong>Marek Dawidowicz</strong> (CMO APAC at YouTube). 9 investments deployed across Nigeria, Kenya, and South Africa.</p>
+      <p><strong>Angel Investor at Hustle Fund</strong> (US) via Angel Squad. <strong>Angel Investor at Jozi Angels</strong> (South Africa). Active investor in Africa and Asia since 2024.</p>
+      <p><strong>Late-Stage Access:</strong> In 2025, Riccardo secured allocations into late-stage rounds of <strong>OpenAI</strong> and <strong>Anthropic</strong> via US-based late-stage venture capital firms &#8212; demonstrating Range Ventures' ability to access deals across stages and geographies.</p>
+      <div class="ltags">
+        <span class="lt">VC Lab Fellow &#183; Top 30</span>
+        <span class="lt">Jedar Capital Residency</span>
+        <span class="lt">A54 Co-Founding Member</span>
+        <span class="lt">Hustle Fund / Angel Squad</span>
+        <span class="lt">Jozi Angels</span>
+        <span class="lt">Visa Accelerator Africa</span>
+        <span class="lt">Techstars Mentor</span>
+        <span class="lt">Founder Institute SA</span>
+        <span class="lt">3 Exits &#183; 3 Operating</span>
+        <span class="lt">OpenAI / Anthropic Access</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="str" id="faq">
+  <div class="sl reveal">Frequently Asked Questions</div>
+  <div class="st reveal">What sophisticated investors <span class="gt">ask us</span></div>
+  <div class="faq reveal">
+    <div class="faq-item">
+      <div class="faq-q">What happens if I want to exit a position early?</div>
+      <div class="faq-a">Early-stage venture is illiquid by nature. SPV interests are generally non-transferable unless a secondary buyer is found and approved. We expect hold periods of 5-8 years. That said, Africa's growing M&amp;A market (67 exits in 2025, +72% YoY) is creating liquidity events earlier than historical norms for strong performers.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What if a deal doesn't reach the $100K minimum investment?</div>
+      <div class="faq-a">If a deal does not reach the minimum threshold from syndicate members, Range Ventures reserves the right to either reduce the allocation, bring in additional co-investors to fill the round, or pass on the deal entirely. No capital is called until the minimum is met and the SPV is fully structured.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How are conflicts of interest managed?</div>
+      <div class="faq-a">Riccardo co-invests personal capital in every deal, ensuring full alignment with syndicate members. All deal terms, fees, and allocations are disclosed in advance. Each SPV has its own subscription documents reviewed by legal counsel. Range Ventures does not take board seats that would create governance conflicts.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How is the SPV dissolved at exit?</div>
+      <div class="faq-a">Upon a liquidity event (acquisition, IPO, or secondary sale), the SPV distributes proceeds to members pro rata after deducting the 10% carried interest. Sydecar and AngelList handle the administrative dissolution, tax documentation, and distributions. Investors receive their share directly.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Why a syndicate instead of a fund?</div>
+      <div class="faq-a">A deal-by-deal structure is fundamentally better for investors. In a traditional VC fund, you commit capital blind for 10 years and trust the GP to deploy it wisely across unknown deals. In a syndicate, you see every deal before committing a single dollar. You choose what to invest in based on your own conviction. There are no management fees draining your capital while it sits idle. There is no J-curve &#8212; your money only moves when a deal you believe in is live. You get full transparency on terms, valuations, and co-investors before each decision. And at 10% carry versus the industry-standard 20%, more of the upside stays with you.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOFT COMMITMENT FORM -->
+<section id="commit">
+  <div class="sc">
+    <div class="sl reveal">Expression of Interest</div>
+    <div class="st reveal">Soft Commitment <span class="gt">Indication</span></div>
+    <p class="sd reveal">This is a non-binding expression of interest. Completing this form indicates your intent to participate in the Range Ventures deal-by-deal syndicate. Formal commitments are made per-deal via individual SPV subscription documents.</p>
+  </div>
+  <div class="abox reveal" style="max-width:640px;margin-left:auto;margin-right:auto;margin-top:2rem">
+    <div style="display:flex;flex-direction:column;gap:1rem">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+        <div>
+          <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Full Name</label>
+          <input type="text" id="sc-name" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t1);outline:none" placeholder="Your full name">
+        </div>
+        <div>
+          <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Email</label>
+          <input type="email" id="sc-email" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t1);outline:none" placeholder="Your email">
+        </div>
+      </div>
+      <div>
+        <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Investor Type</label>
+        <select id="sc-type" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t2);outline:none">
+          <option value="">Select...</option>
+          <option>Individual (HNWI)</option>
+          <option>Family Office</option>
+          <option>Institutional</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Indicative Annual Deployment Range (USD)</label>
+        <select id="sc-range" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t2);outline:none">
+          <option value="">Select a range...</option>
+          <option>$20,000 &#8211; $50,000</option>
+          <option>$50,000 &#8211; $100,000</option>
+          <option>$100,000 &#8211; $250,000</option>
+          <option>$250,000 &#8211; $500,000</option>
+          <option>$500,000+</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Sectors of Interest (Optional)</label>
+        <input type="text" id="sc-sectors" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t1);outline:none" placeholder="e.g. Fintech, Climate, SaaS, Agnostic">
+      </div>
+      <div>
+        <label style="font-size:.7rem;color:var(--purple);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.3rem">Notes (Optional)</label>
+        <textarea id="sc-notes" rows="3" style="width:100%;padding:.6rem .8rem;border:1px solid var(--border2);border-radius:8px;background:var(--bg);font-family:var(--sans);font-size:.85rem;color:var(--t1);outline:none;resize:vertical" placeholder="Any questions or preferences"></textarea>
+      </div>
+      <button id="sc-submit" style="padding:.75rem 2rem;background:linear-gradient(135deg,var(--purple),var(--pink));color:#fff;border:none;border-radius:100px;font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .3s;align-self:flex-start" onmouseover="this.style.transform='translateY(-1px)';this.style.boxShadow='0 4px 16px rgba(124,58,237,0.3)'" onmouseout="this.style.transform='';this.style.boxShadow=''">Submit Expression of Interest</button>
+      <div id="sc-confirm" style="display:none;padding:.8rem;background:var(--bg4);border-radius:8px;font-size:.82rem;color:var(--purple);font-weight:600"></div>
+      <p style="font-size:.65rem;color:var(--t3);line-height:1.5">This form is a non-binding expression of interest only. It does not constitute a commitment to invest, an offer to sell, or a solicitation of an offer to buy any security. All investment decisions are made per-deal through individual SPV subscription documents.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="sl reveal">Next Step</div>
+  <div class="st reveal">Schedule a 30-min Call with <span class="gt">Riccardo</span></div>
+  <p class="sd reveal" style="text-align:center">If you've received this document, you've been personally identified. The syndicate is limited to 30 members. Seats are allocated on a first-committed basis.</p>
+  <div class="cta-wrap reveal">
+    <a href="mailto:riccardo@rangeventures.consulting?subject=Range%20Ventures%20-%20Schedule%20a%20Call&body=Hi%20Riccardo%2C%0A%0AI%27d%20like%20to%20schedule%20a%2030-minute%20call%20to%20discuss%20the%20syndicate.%0A%0AMy%20availability%3A%20%5Bplease%20suggest%20times%5D%0A%0ABest%2C" class="cta-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Schedule a 30-min Call
+    </a>
+    <div class="cta-sub">Or email directly: <span id="contact-email" class="cemail" style="font-size:.8rem"></span></div>
+  </div>
+  <div class="cfine reveal">Range Ventures &#183; Cape Town, South Africa<br><br>Range Ventures operates as an advisory, not an investment fund. This document is for informational purposes only and is shared exclusively with pre-identified, accredited individuals with whom a substantive pre-existing relationship has been established. It does not constitute an offer to sell, a solicitation of an offer to buy, or a recommendation of any security, investment product, or investment strategy. Any investment opportunity presented through Range Ventures is made available solely through individual SPV subscription documents prepared by Sydecar or AngelList, which constitute the sole binding offering materials. All investments in early-stage companies carry significant risk, including total loss of capital. Past performance does not guarantee future results. Prospective investors should consult their own legal, tax, and financial advisors before making any investment decision. Range Ventures and Riccardo Petrantoni are not registered as broker-dealers, investment advisers, or in any securities regulatory capacity.</div>
+</section>
+
+<footer>
+  <div style="display:flex;align-items:center;gap:.4rem"><div class="logo-i" style="width:18px;height:18px;border-radius:5px;font-size:.55rem">&#x1F4A1;</div><span>Range Ventures 2026</span></div>
+  <span>Confidential &#183; For Intended Recipient Only</span>
+</footer>
+
+<script>
+(function(){
+  var n=document.querySelector('nav');
+  if(n)window.addEventListener('scroll',function(){n.classList.toggle('scrolled',window.scrollY>40)});
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(el,i){if(el.isIntersecting){setTimeout(function(){el.target.classList.add('visible')},i*50);obs.unobserve(el.target)}});
+  },{threshold:.06,rootMargin:'0px 0px -20px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el)});
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'});var nr=document.querySelector('.nav-r');if(nr)nr.classList.remove('open')});
+  });
+  var ce=document.getElementById('contact-email');
+  if(ce){var e='riccardo'+'@'+'rangeventures.consulting';ce.textContent=e;ce.onclick=function(){window.location='mai'+'lto:'+e}}
+  var btn=document.getElementById('sc-submit');
+  if(btn)btn.addEventListener('click',function(){
+    var nm=document.getElementById('sc-name').value;
+    var em=document.getElementById('sc-email').value;
+    var tp=document.getElementById('sc-type').value;
+    var rg=document.getElementById('sc-range').value;
+    var se=document.getElementById('sc-sectors').value;
+    var nt=document.getElementById('sc-notes').value;
+    if(!nm||!em||!tp||!rg){document.getElementById('sc-confirm').style.display='block';document.getElementById('sc-confirm').textContent='Please fill in all required fields.';document.getElementById('sc-confirm').style.color='#ef4444';return}
+    var subject='Soft Commitment - '+nm;
+    var body='Name: '+nm+'%0D%0AEmail: '+em+'%0D%0AType: '+tp+'%0D%0ARange: '+rg+'%0D%0ASectors: '+(se||'Agnostic')+'%0D%0ANotes: '+(nt||'None');
+    window.location='mai'+'lto:'+'riccardo'+'@'+'rangeventures.consulting'+'?subject='+encodeURIComponent(subject)+'&body='+body;
+    document.getElementById('sc-confirm').style.display='block';document.getElementById('sc-confirm').style.color='';document.getElementById('sc-confirm').textContent='Thank you, '+nm+'. Your expression of interest will open in your email client. Riccardo will follow up directly.';
+  });
+})();
+</script>
+</body>
+</html>
